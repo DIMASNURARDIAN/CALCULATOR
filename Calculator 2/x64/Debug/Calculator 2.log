@@ -1,0 +1,14 @@
+﻿  Calculator 2.cpp
+C:\Users\KURIKULUM\Desktop\New folder\DIMAS NUR ARDIAN\Calculator 2\Calculator 2\Calculator 2.cpp(5,9): warning C4244: 'return': conversion from 'float' to 'int', possible loss of data
+C:\Users\KURIKULUM\Desktop\New folder\DIMAS NUR ARDIAN\Calculator 2\Calculator 2\Calculator 2.cpp(9,9): warning C4244: 'return': conversion from 'float' to 'int', possible loss of data
+C:\Users\KURIKULUM\Desktop\New folder\DIMAS NUR ARDIAN\Calculator 2\Calculator 2\Calculator 2.cpp(13,9): warning C4244: 'return': conversion from 'float' to 'int', possible loss of data
+C:\Users\KURIKULUM\Desktop\New folder\DIMAS NUR ARDIAN\Calculator 2\Calculator 2\Calculator 2.cpp(17,9): warning C4244: 'return': conversion from 'float' to 'int', possible loss of data
+C:\Users\KURIKULUM\Desktop\New folder\DIMAS NUR ARDIAN\Calculator 2\Calculator 2\Calculator 2.cpp(49,51): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\KURIKULUM\Desktop\New folder\DIMAS NUR ARDIAN\Calculator 2\Calculator 2\Calculator 2.cpp(49,45): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\KURIKULUM\Desktop\New folder\DIMAS NUR ARDIAN\Calculator 2\Calculator 2\Calculator 2.cpp(63,51): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\KURIKULUM\Desktop\New folder\DIMAS NUR ARDIAN\Calculator 2\Calculator 2\Calculator 2.cpp(63,45): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\KURIKULUM\Desktop\New folder\DIMAS NUR ARDIAN\Calculator 2\Calculator 2\Calculator 2.cpp(77,49): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\KURIKULUM\Desktop\New folder\DIMAS NUR ARDIAN\Calculator 2\Calculator 2\Calculator 2.cpp(77,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\KURIKULUM\Desktop\New folder\DIMAS NUR ARDIAN\Calculator 2\Calculator 2\Calculator 2.cpp(90,49): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\KURIKULUM\Desktop\New folder\DIMAS NUR ARDIAN\Calculator 2\Calculator 2\Calculator 2.cpp(90,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  Calculator 2.vcxproj -> C:\Users\KURIKULUM\Desktop\New folder\DIMAS NUR ARDIAN\Calculator 2\x64\Debug\Calculator 2.exe
